@@ -1,6 +1,6 @@
-Welcome to the Makers' Map.
+Welcome to the [Makers' Map](https://nz-maker-map.herokuapp.com/).
 
-The purpose of this project is to (as the name suggests) Map out resources relevant to the Makers' Community.
+The purpose of this project is to (as the name suggests) [Map out resources](https://nz-maker-map.herokuapp.com/) relevant to the Makers' Community.
 
 It does so by collating:
 * People
@@ -9,7 +9,7 @@ It does so by collating:
 * and Events  
 and using Tags (eg. Metadata) to tease out those relationships.  
 
-Post-v.1, we'll list additional resources available, such as Tools and/or P2P chat.
+Post-v.1, we'll include additional resources available, such as Tools (Library of Things), highlight Projects and/or P2P chat.
 
 Ideally this site is more of an aggregation service - polling publicly-available API's & sources, such as MeetUp, FB, etc - rather than becoming yet another platform that needs to be maintained by users, unless they wish to.  
 Data collated should also be made available in an Open manner, so that users can make use of it in innovative ways, thereby adding additional value back to the Commons.
